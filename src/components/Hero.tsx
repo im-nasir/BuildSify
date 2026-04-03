@@ -28,7 +28,7 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <h1 className="text-[42px] md:text-[60px] font-[500] leading-tight">
+          <h1 className="text-[80px] md:text-[84px] font-bold font-montserrat leading-tight uppercase tracking-tight">
             <span className="block">Development</span>
             <span className="block">Solutions</span>
           </h1>

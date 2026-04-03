@@ -1,11 +1,24 @@
 import type { Metadata } from "next"
-import { Poppins } from 'next/font/google'
+import { Poppins, Montserrat, Dancing_Script } from 'next/font/google'
 import RootClientLayout from "@/components/RootClientLayout"
 import "./globals.css"
 
 const poppins = Poppins({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
+  variable: '--font-poppins',
+})
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800', '900'],
+  variable: '--font-montserrat',
+})
+
+const dancingScript = Dancing_Script({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-dancing-script',
 })
 
 export const metadata: Metadata = {
@@ -19,8 +32,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={poppins.className}>
-      <body>
+    <html lang="en" className={`${poppins.variable} ${montserrat.variable} ${dancingScript.variable}`}>
+      <body className={poppins.className}>
         <RootClientLayout>
           {children}
         </RootClientLayout>

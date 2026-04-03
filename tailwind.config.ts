@@ -54,6 +54,12 @@ export default {
   		fontFamily: {
   			poppins: [
   				'var(--font-poppins)'
+  			],
+  			montserrat: [
+  				'var(--font-montserrat)'
+  			],
+  			'dancing-script': [
+  				'var(--font-dancing-script)'
   			]
   		},
   		borderRadius: {

@@ -111,10 +111,10 @@ const Navbar = () => {
                                 <div className="flex items-center justify-between px-3">
                                     <span className="text-[14px] font-[500] text-white/80">Follow me on</span>
                                     <div className="flex gap-3">
-                                        <Link href="https://github.com/AsimRauf" target="_blank" className="text-white hover:text-white/80 transition-all">
+                                        <Link href="https://github.com/im-nasir" target="_blank" className="text-white hover:text-white/80 transition-all">
                                             <FaGithub size={20} />
                                         </Link>
-                                        <Link href="https://linkedin.com/https://www.linkedin.com/in/asim-rauf-43111223b/" target="_blank" className="text-white hover:text-white/80 transition-all">
+                                        <Link href="https://www.linkedin.com/in/dev-nasir-bashir" target="_blank" className="text-white hover:text-white/80 transition-all">
                                             <FaLinkedin size={20} />
                                         </Link>
                                     </div>

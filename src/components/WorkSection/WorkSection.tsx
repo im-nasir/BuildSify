@@ -9,10 +9,10 @@ const WorkSection = () => {
   const router = useRouter();
   const { setCursorVariant } = useCursor();
   const images = [
-    { src: "/work-1.webp", projectPath: "/projects/1" },
-    { src: "/work-2.webp", projectPath: "/projects/2" },
-    { src: "/work-3.webp", projectPath: "/projects/3" },
-    { src: "/work-4.webp", projectPath: "/projects/4" }
+    { src: "/work-1.webp", projectPath: "/projects/e-commerce-platform" },
+    { src: "/work-2.webp", projectPath: "/projects/digital-portfolio" },
+    { src: "/work-3.webp", projectPath: "/projects/saas-dashboard" },
+    { src: "/work-4.webp", projectPath: "/projects/mobile-app" }
   ];
 
   // Optimize scroll handler
