@@ -128,11 +128,21 @@ const ProjectDetail = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-[#442185] text-sm font-medium mb-2 block uppercase tracking-[0.2em]">
+          <span className="animate-gradient-text text-sm font-medium mb-2 block uppercase tracking-[0.2em]">
             {project.category}
           </span>
-          <h1 className="text-4xl md:text-7xl font-bold font-montserrat uppercase tracking-tighter mb-12">
-            {project.title}
+          <h1 className="text-4xl md:text-7xl font-bold font-montserrat uppercase tracking-tighter mb-12 animate-gradient-text overflow-hidden">
+            {project.title.split("").map((char, i) => (
+              <motion.span
+                key={i}
+                initial={{ y: "100%" }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.5, delay: i * 0.05, ease: [0.33, 1, 0.68, 1] }}
+                className="inline-block"
+              >
+                {char === " " ? "\u00A0" : char}
+              </motion.span>
+            ))}
           </h1>
 
           <div className="relative aspect-video rounded-3xl overflow-hidden border border-white/10 mb-12">
@@ -194,7 +204,7 @@ const ProjectDetail = () => {
 
             <div className="space-y-8">
               <div className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                <h3 className="text-sm font-bold uppercase tracking-widest text-[#442185] mb-6">Technologies</h3>
+                <h3 className="text-sm font-bold uppercase tracking-widest animate-gradient-text mb-6">Technologies</h3>
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag, index) => (
                     <span key={index} className="px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-white/80 border border-white/10">

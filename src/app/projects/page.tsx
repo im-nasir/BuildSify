@@ -80,8 +80,31 @@ const ProjectsPage = () => {
           transition={{ duration: 0.6 }}
           className="mb-20"
         >
-          <h1 className="text-5xl md:text-7xl font-bold font-montserrat uppercase tracking-tighter mb-6">
-            Our <span className="text-[#442185]">Projects</span>
+          <h1 className="text-5xl md:text-7xl font-bold font-montserrat uppercase tracking-tighter mb-6 overflow-hidden">
+            {"Our ".split("").map((char, i) => (
+              <motion.span
+                key={i}
+                initial={{ y: "100%" }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.5, delay: i * 0.05, ease: [0.33, 1, 0.68, 1] }}
+                className="inline-block"
+              >
+                {char === " " ? "\u00A0" : char}
+              </motion.span>
+            ))}
+            <span className="animate-gradient-text inline-block">
+              {"Projects".split("").map((char, i) => (
+                <motion.span
+                  key={i}
+                  initial={{ y: "100%" }}
+                  animate={{ y: 0 }}
+                  transition={{ duration: 0.5, delay: (4 + i) * 0.05, ease: [0.33, 1, 0.68, 1] }}
+                  className="inline-block"
+                >
+                  {char}
+                </motion.span>
+              ))}
+            </span>
           </h1>
           <p className="text-white/60 text-lg md:text-xl max-w-2xl font-light">
             A curated selection of our most impactful digital experiences, 
@@ -115,7 +138,7 @@ const ProjectsPage = () => {
                   
                   <div className="absolute bottom-6 left-6 right-6 flex justify-between items-end">
                     <div className="translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                      <span className="text-[#442185] text-sm font-medium mb-2 block uppercase tracking-widest">
+                      <span className="animate-gradient-text text-sm font-medium mb-2 block uppercase tracking-widest">
                         {project.category}
                       </span>
                       <h3 className="text-2xl font-bold font-montserrat uppercase tracking-tight">

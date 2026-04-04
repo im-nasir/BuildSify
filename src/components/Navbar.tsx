@@ -1,22 +1,13 @@
 "use client"
 import Image from 'next/image'
 import Link from 'next/link'
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 
 
 const Navbar = () => {
-    const [scrolled, setScrolled] = useState(false)
     const [isOpen, setIsOpen] = useState(false)
-
-    useEffect(() => {
-        const handleScroll = () => {
-            setScrolled(window.scrollY > 50)
-        }
-        window.addEventListener('scroll', handleScroll)
-        return () => window.removeEventListener('scroll', handleScroll)
-    }, [])
 
     return (
         <div className="fixed w-full flex justify-center p-4 z-[999]">

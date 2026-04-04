@@ -104,6 +104,31 @@ body {
 
 
 
+.animate-gradient-text {
+  background: linear-gradient(45deg, 
+    #442185 20%, 
+    #7c3aed 50%, 
+    #442185 80%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShift 3s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

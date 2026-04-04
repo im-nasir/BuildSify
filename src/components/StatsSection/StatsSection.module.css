@@ -71,11 +71,11 @@
   .number {
     font-size: 2rem;
     font-weight: 500;
-    /* Updated gradient with better visibility */
+    /* Updated gradient with purple to match projects page */
     background: linear-gradient(45deg, 
-      #5990ff 20%, 
-      #84afff 50%, 
-      #5990ff 80%
+      #442185 20%, 
+      #7c3aed 50%, 
+      #442185 80%
     );
     background-size: 200% auto;
     -webkit-background-clip: text;
@@ -98,7 +98,7 @@
 .divider {
   width: 40px;
   height: 2px;
-  background-color: white;
+  background-color: #442185;
   margin: 1rem 0;
 }
 

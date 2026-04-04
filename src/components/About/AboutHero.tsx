@@ -4,10 +4,22 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 import { InteractiveGridPattern } from '@/components/magicui/interactive-grid-pattern'
 import { cn } from '@/lib/utils'
+import { Github, Linkedin, Twitter, Mail } from 'lucide-react'
 
 const AboutHero = () => {
     return (
         <div className="min-h-screen w-full bg-black flex items-center justify-center relative overflow-hidden pt-20">
+            {/* SVG Gradient Definition */}
+            <svg width="0" height="0" className="absolute">
+                <defs>
+                    <linearGradient id="purple-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#442185" />
+                        <stop offset="50%" stopColor="#7c3aed" />
+                        <stop offset="100%" stopColor="#442185" />
+                    </linearGradient>
+                </defs>
+            </svg>
+
             {/* Background Grid with Purple Touch */}
             <div className="absolute inset-0 z-0 opacity-40">
                 <InteractiveGridPattern
@@ -40,7 +52,7 @@ const AboutHero = () => {
             {/* Foreground Content */}
             <div className="relative z-10 w-full max-w-7xl mx-auto px-4 flex flex-col items-center">
                 
-                {/* Image Container with Floating Hand-written "Engineer" */}
+                {/* Image Container */}
                 <div className="relative w-[300px] md:w-[450px] lg:w-[500px] aspect-square flex items-center justify-center">
                     
                     {/* Nasir's Image */}
@@ -72,8 +84,25 @@ const AboutHero = () => {
                     >
                         <h2 className="text-white text-sm md:text-lg font-medium leading-relaxed uppercase tracking-widest">
                             Hi, I'm <br />
-                            <span className="text-purple-400">Nasir Bashir</span>
+                            <span className="animate-gradient-text">Nasir Bashir</span>
                         </h2>
+                        
+                        {/* Socials Integrated */}
+                        <div className="flex items-center gap-4 my-4">
+                            <motion.a whileHover={{ y: -3 }} href="#" className="transition-all hover:brightness-150">
+                                <Github size={18} stroke="url(#purple-gradient)" />
+                            </motion.a>
+                            <motion.a whileHover={{ y: -3 }} href="#" className="transition-all hover:brightness-150">
+                                <Linkedin size={18} stroke="url(#purple-gradient)" />
+                            </motion.a>
+                            <motion.a whileHover={{ y: -3 }} href="#" className="transition-all hover:brightness-150">
+                                <Twitter size={18} stroke="url(#purple-gradient)" />
+                            </motion.a>
+                            <motion.a whileHover={{ y: -3 }} href="#" className="transition-all hover:brightness-150">
+                                <Mail size={18} stroke="url(#purple-gradient)" />
+                            </motion.a>
+                        </div>
+
                         <p className="text-white/40 text-[10px] md:text-xs mt-2 font-light">
                             Creative Solutions For Next-Gen Digital Products
                         </p>
@@ -89,22 +118,11 @@ const AboutHero = () => {
                         <p className="text-white/40 text-[10px] md:text-xs font-light uppercase tracking-widest">
                             Software Architect & Designer
                         </p>
-                        <h3 className="text-white text-sm md:text-lg font-medium mt-1 uppercase tracking-widest">
+                        <h3 className="animate-gradient-text text-sm md:text-lg font-medium mt-1 uppercase tracking-widest">
                             Nasir Bashir
                         </h3>
                     </motion.div>
                 </div>
-
-                {/* Bottom Left: Icons/Search (matches reference) */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.8, delay: 1 }}
-                    className="absolute bottom-8 left-8 flex items-center gap-4 text-purple-400"
-                >
-                    
-                </motion.div>
-
             </div>
 
             {/* Decorative Purple Lines/Elements */}

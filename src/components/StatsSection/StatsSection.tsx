@@ -80,7 +80,7 @@ const StatsSection = () => {
           }}
           viewport={{ once: true }}
         >
-          <span className={styles.heading}>
+          <span className={`${styles.heading} animate-gradient-text`}>
             Blending Creativity with Functionality
           </span>
           <div className={styles.divider}></div>
